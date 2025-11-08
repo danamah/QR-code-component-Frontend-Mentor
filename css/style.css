@@ -1,0 +1,54 @@
+:root{
+    --main-body-bg:#D6E2F0;
+    --main-font-color:rgb(31, 50, 81);
+    --para-font-color:rgb(123, 135, 157);
+}
+body{
+    background-color: var(--main-body-bg);
+    font-family: "Outfit", sans-serif;
+}
+div.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card-des{
+    width: 45%;
+    padding: 10px;
+    background-color: white;
+    border-radius: 16px;
+    -webkit-border-radius: 16px;
+    -moz-border-radius: 16px;
+    -ms-border-radius: 16px;
+    -o-border-radius: 16px;
+}
+.card-des .image{
+    overflow: hidden;
+    border-radius: 8px;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+    padding: 20px;
+}
+.card-des .image img{
+    border-radius: 8px;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+}
+.card-des .card-cont h2{
+    color: var(--main-font-color);
+}
+.card-des .card-cont p{
+    color: var(--para-font-color);
+}
+@media screen and (max-width:992px) {
+    .card-des{
+    width: 75%;}
+}
+@media screen and (max-width:768px) {
+    .card-des{
+    width: 85%;}
+}
